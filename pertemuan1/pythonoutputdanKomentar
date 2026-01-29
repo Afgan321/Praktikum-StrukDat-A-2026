@@ -1,0 +1,10 @@
+print ("Hello world!, ", end="")
+print ("kenalin, aku Ianniitakottnyee")
+tahunSekarang = 2026
+tahunLahir = 2007 #tahun lahir Iann
+print ("aku tahun ini berumur", tahunSekarang-tahunLahir, "tahun. \nsalam kenal yaa!")
+"""
+Halo, Aku Ferdy Apriliansyah, panggil aku Ian yaa!
+Aku dari S1 Teknik Informatika kelas A
+salam kenal yaa teman-teman!
+"""

@@ -1,0 +1,20 @@
+#specify a variable type
+
+#integers
+a = int(0.9) #will be 0
+print(a)
+b = int("6") #will be 6
+print(b)
+
+#floats
+d = float(8) #will be 8.0
+e = float("7") #will be 7.0
+f = float("5.2") #will be 5.2
+
+#strings
+g = str("b5") #will be 'b5'
+h = str(45) #will be '45'
+i = str(0.8) #will be '0.8'
+
+
+

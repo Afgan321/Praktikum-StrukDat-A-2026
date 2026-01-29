@@ -1,0 +1,47 @@
+#Boolean Values
+x = 27
+y = 16
+
+if x > y:
+  print("x lebih besar a")
+else:
+  print("x tidak lebih besar a")
+
+#Evaluate Values and Variables
+a = "gatau"
+b = 2
+
+print(bool(a))
+print(bool(b))
+
+#Most Values are True
+bool("efg")
+bool(456)
+bool(["mobil", "ban", "pintu"])
+
+#Some Values are False
+class ruangKelas():
+  def __len__(self):
+    return 0
+
+objek = ruangKelas()
+print(bool(objek))
+
+#Functions can Return a Boolean
+def myFunction() :
+  return True
+
+print(myFunction())
+
+#Print "YES!" if the function returns True, otherwise print "NO!":
+def myFunction() :
+  return True
+
+if myFunction():
+  print("YES!")
+else:
+  print("NO!")
+
+#Check if an object is an integer or not:
+x = 200
+print(isinstance(x, int))

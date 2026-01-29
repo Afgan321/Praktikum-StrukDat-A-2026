@@ -1,0 +1,136 @@
+#strings
+print("multo goat")
+print('multo gaot')
+#'multo gaot' is the same as "multo goat"
+
+#Quotes Inside Quotes
+print("hari jum'at")
+print("fahrul teriak 'solo kill!'")
+print('dia dijuluki "top global kadita"')
+
+#Assign String to a Variable
+f = "hebat"
+print(f)
+
+#Multiline Strings
+t = """praktikum struktur data hari kamis
+tanggal 29 januari."""
+print(t)
+
+#Strings are Arrays
+c = "dunia halo"
+print(c[3])
+
+#Looping Through a String
+for x in "onic juara mseries":
+  print(x)
+
+#String Length
+l = "new year new me"
+print(len(l))
+
+#Check String
+txt = "i eat an apple"
+print("eat" in txt)
+
+#Use it in an if statement:
+txt = "i eat an apple"
+if "eat" in txt:
+  print("Yes, 'eat' is present.")
+
+#Check if NOT
+txt = "i eat an apple"
+print("bebek danau" not in txt)
+
+#Use it in an if statement:
+txt = "i eat an apple"
+if "bebek danau" not in txt:
+  print("No, 'bebek danau' is NOT present.")
+
+
+#SLICING STRINGS
+
+#Slicing
+y = "dunia terbalik"
+print(y[5:7])
+
+#Slice From the Start
+x = "dunia terbalik"
+print(x[:7])
+
+#Slice To the End
+z = "dunia terbalik"
+print(z[5:])
+
+#Negative Indexing
+b = "Dunia terbalik!"
+print(b[-6:-4])
+
+#MODIFY STRUNGS
+
+#Upper Case
+k = "Huruf kecil"
+print(k.upper())
+
+#Lower Case
+j = "HURUF BESAR"
+print(j.lower())
+
+#Remove Whitespace
+ab = " spasi "
+print(ab.strip()) # returns "spasi"
+
+#Replace String
+ac = "kipas angin"
+print(ac.replace("a", "s"))
+
+#Split String
+ad = "kipas angin"
+print(ad.split("a")) # returns ['kip', 's ', 'ngin']
+
+#CONCATENATE STRINGS
+
+#String Concatenation
+ae = "apa"
+ba = "kabar"
+ca = ae + ba
+print(ca)
+
+#To add a space between them, add a " ":
+af = "kabar"
+bb = "apa"
+cc= af + " " + bb
+print(cc)
+
+#FORMAT STRINGS
+
+#String Format
+#F-Strings
+umur = 23
+txt = f"saya berumur {umur}"
+print(txt)
+
+#Placeholders and Modifiers
+waktu = 30
+txt = f"saya belajar sekitar {waktu} menit"
+print(txt)
+
+#Display the price with 2 decimals:
+waktu = 3.5
+txt = f"saya istirahat sekitar {waktu:.2f} jam"
+print(txt)
+
+
+#Perform a math operation in the placeholder, and return the result:
+txt = f"lebar nya bertambah jadi {5 * 5} meter"
+print(txt)
+
+
+#ESCAPE CHARACTERS
+#The escape character allows you to use double quotes when you normally would not be allowed:
+txt = "mereka memanggil nya \"pro player\" mobile legends."
+
+
+#STRINGS METHODS
+apa = "Fahcrul Multo"
+print(apa.isupper())

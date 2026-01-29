@@ -1,0 +1,30 @@
+a = "Hello world"
+b = 57
+c = 29.8
+d = 2j
+e = ["buryam", "penyEt", "kebub"]
+f = ("me", "gwe", "am", "i")
+g = range(17)
+h = {"cat" : "wiwiwi", "kitty" : "awooo"}
+i = {"don\'t", "you", "notice", "how"}
+j = frozenset({"Fer", "Ian", "april"})
+k = False
+l = b"Pseudocode susah"
+m = bytearray(7)
+n = memoryview(bytes(4))
+o = None
+print (type(a))
+print (type(b))
+print (type(c))
+print (type(d))
+print (type(e))
+print (type(f))
+print (type(g))
+print (type(h))
+print (type(i))
+print (type(j))
+print (type(k))
+print (type(l))
+print (type(m))
+print (type(n))
+print (type(o))

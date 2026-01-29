@@ -1,0 +1,27 @@
+x = 2 #int
+y = 3,5 #float
+z = 5j #complex
+a = z*z
+print(a)
+print(type(x))
+print(type(y))
+print(type(z))
+#type conversion
+a = 2
+b = 5.8
+c = 3
+
+#convert from int to float
+x = float(a)
+#convert from float to int
+y = int(b)
+#convert from int to complex
+z = complex(c)
+print(x)
+print(y)
+print(z)
+
+#random number
+import random
+print(random.randrange(0, 25))
+

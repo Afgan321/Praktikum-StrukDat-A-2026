@@ -1,0 +1,33 @@
+#py Variable
+a = 2
+a = ("dua")
+print (a)
+b = str(9)
+c = int(8.8)
+d = float(7)
+print (c)
+print(type(a))
+A = "tiga"
+print (a)
+print (A)
+#Variable Names
+stikerWa = "abcd"
+print (stikerWa)
+#Assign Multiple Values
+stikerWa = "apcb"
+a = A = b = stikerWa
+print (a)
+print (A)
+print (b)
+bestprenforneper = ["wlee", "uhahaha", "takottnyee"]
+i, j, k = bestprenforneper
+print (i)
+print (j)
+print (k)
+#Output Variables
+print (i, j, k)
+print (i + j + k)
+#Global Variable
+def fungsiGw():
+    print("Gw", j)
+fungsiGw()
